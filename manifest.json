@@ -1,0 +1,10 @@
+{
+  "name": "Stark Varg SM · D400 Alanya-Mersin",
+  "short_name": "Stark Varg SM",
+  "description": "Alanya-Mersin (D400) sahil yolunda 3D FPV Stark Varg SM sürüş oyunu",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#061321",
+  "theme_color": "#061321"
+}
